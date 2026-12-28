@@ -1,0 +1,11 @@
+{
+  "version": "0.8.0",
+  "notes": "- Neu: Das Programm meldet neue Versionen auf der Startseite. „Jetzt aktualisieren“ lädt und installiert sie, danach startet es von selbst neu. Deine Planungen bleiben erhalten\n- „Nach Updates suchen“ steht unten auf der Startseite neben der Versionsnummer",
+  "pub_date": "2026-12-28T17:31:30.514Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ05SQWhSa0t5bTlrTmlyUWZmbnVEUndkT2JPcGNWUWVVL0twV3ZueXBFcGVGV1FjOURjb2JPYzlNTGxkWGFzQnYzcmdUTXI3emJQV1hZdUpPeklUQkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5MDY1CWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMAowOEliWFdlUWJBUmlFSzJaRXM4aGpyQXJFbm1TcXJGSTFXZ2k3RUlrTmZ1a20yK2NMMEJJamZXMy9qeHZQWWJMTlV6bUliMXllQXZ2R2FaWFpvbHNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.8.0/HWS-Aufstellplaner-Setup.exe"
+    }
+  }
+}
