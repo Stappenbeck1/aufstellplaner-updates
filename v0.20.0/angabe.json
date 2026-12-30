@@ -1,0 +1,15 @@
+{
+  "version": "0.20.0",
+  "notes": "- Heizraum, Leitung durchschneiden: Rohr anklicken, „Schneiden“, dann den neuen Weg Punkt für Punkt anklicken. Endet er am alten Stück, ist es wieder eine Leitung und der Umweg verschwindet. „Andere Seite“ führt die andere Hälfte weiter, „Nur schneiden“ lässt beide Enden offen, Esc macht alles rückgängig\n- Heizraum, vervielfältigen: Gerät oder Teil im Rohr anklicken und Strg und D drücken (am Mac Befehl und D). Dasselbe noch einmal hängt an der Maus, ein Klick setzt es hin. Strg und C, dann Strg und V geht genauso, auch „Kopieren“ auf der Karte\n- Heizraum, Entlüfter: Im Vorlauf schlägt das Programm Automatikentlüfter mit Absperrventil vor, im Rücklauf und wo es eng ist Handentlüfter. Beide sitzen senkrecht auf einem T-Stück mit weitem Abgang, das auch in der Materialliste steht",
+  "pub_date": "2026-12-30T09:07:16.044Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ0JUb2N2bWdlVXJ6NFNLdzBuekFqUmVTNUZLSndweFl0cW82ankvYTk5NlpMMFB3TUFmZXZpa3RmTE1wVU5zcmhibzZPN3kyajFtcGliQUpJRFZBOWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxNDQ0CWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCjhPbHVWWHRTdFFlK0ZYN0VqYVA2QTU0WnBxTUlNd3pzM3A5T1hNOXFzTkNqaG1ZNGVCZVM3RUlLYi95RVdhaUwwd0tFVHQxYjUvZ2R6L0FjK1diZUFRPT0K",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.20.0/HWS-Aufstellplaner-Setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ0g5Nk9MdEhiZTZLOHpSNE96aUhxamdBV2d3UEVDSnFQR1cxYVlrNk1ONk1TNFVvR0RkSUVsa3ByWUJ2SDZLZlQyZ0lzUVhsY2xHejNiZGE1c2EvT0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIwNjI0CWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIwLjAKeTE0ZFJyTGx0L29hakdzcU5qUGgvbHNFeXp5c0c0Uks1NjEvdlZOUVpCVjV2YWFaL2wveXF6b3FPcWw4cXdxdWRLeWROMnFoVmVDVnkvaW9ZWDNQQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.20.0/Aufstellplaner-Mac.app.tar.gz"
+    }
+  }
+}
