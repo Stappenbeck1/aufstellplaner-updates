@@ -1,0 +1,15 @@
+{
+  "version": "0.19.0",
+  "notes": "- 3D-Ansicht für den Kunden: Unter „Pläne“ entsteht eine einzelne Datei, in der sich dein Kunde Wärmepumpe und Heizraum selbst ansieht, draußen drehen, drinnen umhergehen. Sie läuft am Computer im Browser, ohne Internet und ohne Programm. Dein Logo ist drin, Maße, Schall und der Name des Kunden nicht\n- „An den Kunden mailen“ öffnet dein eigenes Mailprogramm mit Adresse, Text und Datei. Abschicken tust du selbst, Zugangsdaten braucht das Programm nicht. Nimmt dein Mailprogramm die Datei nicht von selbst an, liegt sie im Ordner daneben zum Hineinziehen\n- Neu bei den Kundendaten: die E-Mail-Adresse",
+  "pub_date": "2026-12-30T07:55:14.433Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ0V0YXlHT09LQ0g5QnJvWm5rTDBWSnYwVTR4MVZDVituajhHUGhwUjF1VjAwZnE3MjR0QUREUUlDWlU1N0xFL0xkWEdwd2R4cHdQMEVDUWFUc21iTWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE3MTgxCWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyXzAuMTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4wCnRReXBuckZQZUJOQ0Qzd0pudzB3TVZJQ1VtcHVXRmFyUWxXSUtKdlFjUU5CWGE0UXVRQVpNYzJIMWNmcUUzS01KM1VobHhvMWcvTFducHIzRHVRc0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.19.0/HWS-Aufstellplaner-Setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ0dpamQ4UTJSWkpXU1dmaVBUcnZrVE5pS1VScFhlSzVNNzc0SjNYdDI0Z3RsRWk1QU5lbExmaENERFpWTDJnTlRqK2hKZ2hSa3A5TFlSenh6RWVYNGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1ODg2CWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE5LjAKcDVHNHpnc1VtS1g1dyt3VXBtWUhQcTNKVVNYVzVWUnM2YkNmcVNOS0FNOHh3bmJXSm5OcVRnVTdSVmo3cjhkMEo0bTNkM2JxcDRLWGdiMEZjYWJnQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.19.0/Aufstellplaner-Mac.app.tar.gz"
+    }
+  }
+}
