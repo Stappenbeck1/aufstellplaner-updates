@@ -1,0 +1,15 @@
+{
+  "version": "0.24.0",
+  "notes": "- Heizraum, Rohre mit den Pfeiltasten fahren: Anschluss anklicken, Taste halten, das Rohr läuft. Lässt du los, hält es an. V fährt von der Wand weg, Z wieder zurück. Kurz antippen sind 10 cm, mit Umschalt 1 cm. Die Rücktaste nimmt das letzte Stück weg\n- Heizraum, das Bild geht mit: Beim Fahren dreht sich der Raum von selbst so, dass du das Rohr gut siehst\n- Heizraum, drei Ansichten: Solange du ein Rohr ziehst, stehen rechts von oben, von vorn und von der Seite klein daneben. Ein Klick darauf dreht auch das große Bild, ein Klick auf einen Anschluss darin nimmt ihn als Ziel\n- Heizraum, letztes Stück: Ziel anklicken, und das Programm legt den Rest mit allen Bögen. Vorher siehst du ihn gestrichelt. Auf gleicher Höhe mit einem passenden Anschluss hält das Rohr kurz an\n- Heizraum, Dämmung: Beim Verlegen siehst du nur die blanken Rohre, danach fragt das Programm, ob es dämmen soll",
+  "pub_date": "2027-01-01T15:43:14.594Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ01EeGF0T2tBNmk1RFd0bWZRMnBXOGplOTloSEl5Zko1QnRJYnJQdjM1UDJ1V0M2ZVVmeFpyWFZlMitIMGNKNC9xRXpIZTVwOHpiS1lXTjM1dTRHdXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE4MTcwCWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyXzAuMjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4wCmIrdXpETUJCS1cyVVkzdTkwb0hEQ2JwWHVVcjZaSktqcVV1NVRmVFFTRjZIQkR0S3BYV1NrdDg1K2RBaThFam1nTlBmb1RSK1h6bE5RM1d5V3lsZURRPT0K",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.24.0/HWS-Aufstellplaner-Setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjg4VEtpaTdPQ0FrQTNldDJVaDdFMGlFQ05uWnBHT3BVakF6Q1phWHJ0aGxCWEQ1cTlGcG1Ccy9RLytDQzNFaU5QOTROUmFxdlYxZFRJMUhra2JYSjh6YXBUdU1SZUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3NzQ0CWZpbGU6SFdTIEF1ZnN0ZWxscGxhbmVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjI0LjAKa01qM3c4cXJCc0Z2VVlOY0MwY1ZhUkl3N3FKeU1kSjRzU1BuaFhxaWNiYVNjWU9HK2NScFhzWVA1bTBqUFh2ZUpmTmgxQ2QvVVhRYU9SNTJiSTBUQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/Stappenbeck1/aufstellplaner-updates/main/v0.24.0/Aufstellplaner-Mac.app.tar.gz"
+    }
+  }
+}
